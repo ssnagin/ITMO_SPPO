@@ -1,4 +1,5 @@
 {
   "accentColor": "#47eaff",
-  "cssTheme": "Obsidianite"
+  "cssTheme": "Obsidianite",
+  "showRibbon": true
 }
